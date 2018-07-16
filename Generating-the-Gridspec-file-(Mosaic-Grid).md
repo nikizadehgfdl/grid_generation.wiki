@@ -12,8 +12,8 @@ This will create a build directory. Now go to the workdir where the supergrid an
 cd workdir
 ln -s tripolar_dispsp_res8.nc ocean_hgrid.nc
 ln -s topog_0125_v1.nc ocean_topog.nc
-../build/tools/make_solo_mosaic/make_solo_mosaic --num_tiles 1 --dir . --mosaic_name ocean_mosaic --tile_file ocean_hgrid.nc --periodx 360.
-../build/tools/make_quick_mosaic/make_quick_mosaic --input_mosaic ocean_mosaic.nc --mosaic_name grid_spec --ocean_topog ocean_topog.nc
+/home/z1l/bin/tools_20180214/make_solo_mosaic --num_tiles 1 --dir . --mosaic_name ocean_mosaic --tile_file ocean_hgrid.nc --periodx 360.
+/net2/nnz/FRE-NCtools/build.fre-nctools.gfdl-ws.all.DESy0/tools/make_quick_mosaic/make_quick_mosaic --input_mosaic ocean_mosaic.nc --mosaic_name grid_spec --ocean_topog ocean_topog.nc
 ln -s ocean_topog.nc topog.nc
 ```
 You'll end up with the following files that can be copied to the INPUT/ of ocean-ice experiments to be used for model runs:
