@@ -19,11 +19,11 @@ ln -s ocean_topog.nc topog.nc
 You'll end up with the following files that can be copied to the INPUT/ of ocean-ice experiments to be used for model runs:
 
 ```
-atmos_mosaic_ttttXland_mosaic_tttt.nc
-atmos_mosaic_ttttXocean_mosaic_tttt.nc
+atmos_mosaic_tile1Xland_mosaic_tile1.nc
+atmos_mosaic_tile1Xocean_mosaic_tile1.nc
 grid_spec.nc
 land_mask.nc
-land_mosaic_ttttXocean_mosaic_tttt.nc
+land_mosaic_tile1Xocean_mosaic_tile1.nc
 ocean_hgrid.nc
 ocean_mask.nc
 ocean_mosaic.nc
