@@ -8,8 +8,10 @@ cd WHERE_MOSAIC_GRID_IS
 
 wget  -nv http://data1.gfdl.noaa.gov/~nnz/mom4/COREv2/data_IAF/CORRECTED/calendar_years/runoff.daitren.iaf.20120419.nc
 
+wget -nv http://data1.gfdl.noaa.gov/~nnz/mom4/COREv2/data_IAF/CORRECTED/calendar_years/runoff.daitren.clim.10FEB2011.nc -O runoff.daitren.clim.v2011.02.10.nc
 
-../adcroft/regrid_runoff/regrid_runoff.py --fast_pickle ocean_hgrid.nc ocean_mask.nc runoff.daitren.clim.20120419.nc --fms runoff.daitren.clim.2880x2240.v20180716.nc
+
+../adcroft/regrid_runoff/regrid_runoff.py --fast_pickle ocean_hgrid.nc ocean_mask.nc runoff.daitren.clim.v2011.02.10.nc --fms runoff.daitren.clim.2880x2240.v20180716.nc
 
 ../adcroft/regrid_runoff/regrid_runoff.py  --fast_pickle ocean_hgrid.nc ocean_mask.nc runoff.daitren.iaf.20120419.nc --fms -n 720 runoff.daitren.iaf.2880x2240.v20180716.nc
 
