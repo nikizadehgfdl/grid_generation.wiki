@@ -6,9 +6,7 @@ git clone https://github.com/adcroft/regrid_runoff.git
 
 cd WHERE_MOSAIC_GRID_IS
 
-wget -nv ftp://ftp.gfdl.noaa.gov/home/aja/OM4_05_grid.unpacked/runoff.daitren.clim.720x576.v20180328.nc
-
-wget -nv http://data1.gfdl.noaa.gov/~nnz/mom4/COREv2/data_IAF/CORRECTED/calendar_years/runoff.daitren.clim.10FEB2011.nc -O runoff.daitren.clim.v2011.02.10.nc
+wget  -nv http://data1.gfdl.noaa.gov/~nnz/mom4/COREv2/data_IAF/CORRECTED/calendar_years/runoff.daitren.iaf.20120419.nc
 
 
 ../adcroft/regrid_runoff/regrid_runoff.py --fast_pickle ocean_hgrid.nc ocean_mask.nc runoff.daitren.clim.20120419.nc --fms runoff.daitren.clim.2880x2240.v20180716.nc
