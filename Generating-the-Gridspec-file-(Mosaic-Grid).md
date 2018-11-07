@@ -1,4 +1,6 @@
-One you have the horizontal supergrid and the corresponding topography grid, you can generate the gridspec (AKA  Mosaic grid) that the models consume. For this you would need to obtain and compile the [frenctools](https://github.com/NOAA-GFDL/FRE-NCtools). This example is for gaea platform:
+## Creating the mosaic bundle
+
+Once you have the horizontal supergrid and the corresponding topography grid, you can generate the gridspec (AKA  Mosaic grid) that the models consume. For this you would need to obtain and compile the [frenctools](https://github.com/NOAA-GFDL/FRE-NCtools). This example is for gaea platform:
 
 ```
 git clone https://github.com/NOAA-GFDL/FRE-NCtools.git 
@@ -30,4 +32,9 @@ ocean_mosaic.nc
 ocean_topog.nc
 topog_0125_v1.nc
 tripolar_dispsp_res8.nc
+```
+## Creating a processor mask_table 
+mask_tables help you avoid assigning idle cores on the land and save you the compute cost.
+```
+/net2/nnz/FRE-NCtools/build.fre-nctools.gfdl-ws.all.DESy0/tools/check_mask/check_mask --grid_file ocean_mosaic.nc --ocean_topog ocean_topog.nc --layout 120,140
 ```
