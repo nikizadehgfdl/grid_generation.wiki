@@ -15,6 +15,7 @@ cd workdir
 ln -s tripolar_dispsp_res8.nc ocean_hgrid.nc
 ln -s topog_0125_v1.nc ocean_topog.nc
 #Zhi's hot fix for the tool make_solo_mosaic
+module load hdf5/1.8.8
 module load mpich2/1.2.1p1
 /home/z1l/bin/tools_20180214/make_solo_mosaic --num_tiles 1 --dir . --mosaic_name ocean_mosaic --tile_file ocean_hgrid.nc --periodx 360.
 /net2/nnz/FRE-NCtools/build.fre-nctools.gfdl-ws.all.DESy0/tools/make_quick_mosaic/make_quick_mosaic --input_mosaic ocean_mosaic.nc --mosaic_name grid_spec --ocean_topog ocean_topog.nc
