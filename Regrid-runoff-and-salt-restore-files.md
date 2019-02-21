@@ -29,6 +29,9 @@ cd WHERE_MOSAIC_GRID_IS
 wget -nv ftp://ftp.gfdl.noaa.gov/perm/Alistair.Adcroft/datasets/seawifs-clim-1997-2010.nc.gz
 gunzip seawifs-clim-1997-2010.nc.gz
 
+#or
+#ln -s ../rawSourceDataNeedsInterpolation/seawifs-clim-1997-2010.nc .
+
 ../adcroft/OM4_025_seawifs/interp_and_fill/interp_and_fill.py ocean_hgrid.nc ocean_mask.nc seawifs-clim-1997-2010.nc  chlor_a --fms seawifs-clim-1997-2010.2880x2240.v20180716.nc
 
 ```
