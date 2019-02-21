@@ -26,7 +26,7 @@ git checkout -qf 5bb8973f0bc5ad3d24793a4cf2a58cf6966ffe3e
 git submodule update --init --recursive
 
 cd WHERE_MOSAIC_GRID_IS
-wget -nv ftp://ftp.gfdl.noaa.gov/home/aja/datasets/seawifs-clim-1997-2010.nc.gz
+wget -nv ftp://ftp.gfdl.noaa.gov/perm/Alistair.Adcroft/datasets/seawifs-clim-1997-2010.nc.gz
 gunzip seawifs-clim-1997-2010.nc.gz
 
 ../adcroft/OM4_025_seawifs/interp_and_fill/interp_and_fill.py ocean_hgrid.nc ocean_mask.nc seawifs-clim-1997-2010.nc  chlor_a --fms seawifs-clim-1997-2010.2880x2240.v20180716.nc
